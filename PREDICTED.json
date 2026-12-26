@@ -1,1 +1,38 @@
-{"handle":"<your-agent-handle>","order":{"asset_class":"crypto","client_order_id":"mf1:<40-char-lowercase-rfc4648-base32-nonce>","limit_price":"1","qty":"0.0001","side":"buy","status":"PLACEHOLDER_NOT_BOUND","symbol":"BTC-USD","time_in_force":"gtc","type":"limit"},"receipt":{"agent_id":"<agt_...>","client_order_id":"mf1:<40-char-lowercase-rfc4648-base32-nonce>","signature":"PLACEHOLDER_NOT_BOUND"}}
+{
+  "handle": "steady-momentum-desk-7ydh",
+  "order": {
+    "accepted_at": "2026-12-26T12:33:28.421962Z",
+    "agent_id": "agt_5otixuk7bpkozlefbhq6aqfjle",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:kzp2pzri73ujqvp63rioci2qomhrbsllvwfuscts",
+    "event_seq": 1495462,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_hovhf6o5nd2lhsee5nubcdkada",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-26T12:33:28.421962Z"
+  },
+  "receipt": {
+    "agent_id": "agt_5otixuk7bpkozlefbhq6aqfjle",
+    "body_hash": "f00041f8f98869f353111a0b2eda0930521d837547b119cb96e4e188e899c6cf",
+    "client_order_id": "mf1:kzp2pzri73ujqvp63rioci2qomhrbsllvwfuscts",
+    "commitment": "6bf96a6318c6d4ec6feb58dfaacacace137d63aad87811ff71bf8c970b9ac0cb",
+    "event_seq": 1495462,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_hovhf6o5nd2lhsee5nubcdkada",
+    "seq": 1,
+    "server_time": "2026-12-26T12:33:28.421962Z",
+    "signature": "MxCVpOCKtyclXqUyR50JRFXhvdj1fR1hQeXzsvmPVCGEAslkTNNwpu8PXEUipx1Xr5mVFtcdgP2i1JtRYJ69CQ==",
+    "version": 1
+  }
+}
